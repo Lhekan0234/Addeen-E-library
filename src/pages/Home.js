@@ -23,6 +23,14 @@ function Home() {
     return () => unsubscribe();
   }, []);
 
+// Featured Spotlight Publications
+  const featuredBooks = [
+    { id: 'f1', title: 'Al-Fiqh Al-Manhaji', author: 'Dr. Mustafa Al-Khin', category: 'Fiqh', price: 2000, fileUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf' },
+    { id: 'h1', title: 'Sahih al-Bukhari', author: 'Imam Al-Bukhari', category: 'Hadith', price: 2000, fileUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf' },
+    { id: 's1', title: 'Al-Raheeq Al-Makhtum', author: 'Safi-ur-Rahman', category: 'Seerah', price: 2000, fileUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf' },
+    { id: 'r1', title: 'Optimizing Cloud Query Processing', author: 'Dr. A. R. Adeleke', category: 'Academic Research', price: 2500, fileUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf' }
+  ]; 
+  
   // Cart Helper Functions
   const addToCart = (book) => {
     setCart((prevCart) => {
